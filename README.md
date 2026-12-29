@@ -15,6 +15,11 @@ On Mac or Linux: `pip install -r requirements.txt`, then `python live.py`.
 If ShareSansar stops working, you can add a second live source that reads NEPSE's own site (needs Python 3.11 or newer):
 `python -m pip install https://github.com/basic-bgnr/NepseUnofficialApi/archive/refs/heads/dev.zip`
 
+## Put it on Render
+1. Push these files to GitHub, with `render.yaml` in the top folder.
+2. On Render: New, Blueprint, choose the repo, Apply.
+The page is public to anyone with the address. On the free plan it sleeps after 15 minutes without visitors.
+
 ## The chart
 Click a stock card to open it. Scroll or pinch to zoom, drag to move, drag the price scale to stretch it, double-click the scale to reset.
 Drawing tools: trend line, ray, price line, demand and supply boxes, Fibonacci, buy plan, measure and text. Click a drawing to move it; press Delete to remove it, Ctrl+Z to undo. Drawings are saved in this browser for each stock.

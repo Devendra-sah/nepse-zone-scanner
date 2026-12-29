@@ -1,0 +1,6 @@
+__pycache__/
+prices/
+venv/
+*.pkl
+data.new.js
+.DS_Store
